@@ -1,0 +1,5 @@
+{
+  "version": 1,
+  "comment": "에셋 ID → public/assets/ 기준 상대 경로. 항목이 없거나 파일이 없으면 코드 플레이스홀더가 쓰인다. ID 규칙은 ASSETS_TODO.md 참고.",
+  "assets": {}
+}
